@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://damagyeol.github.io/damagyeol/sitemap.xml
+Sitemap: https://damagyeol.github.io/sitemap.xml
